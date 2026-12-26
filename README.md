@@ -1,6 +1,6 @@
 # medical-appointment-no-shows
 
-![Dashboard]<img width="575" height="323" alt="Screenshot 2026-12-26 182303" src="https://github.com/user-attachments/assets/325d481b-5b6c-493a-850a-2624d354ac7e" />
+<img width="575" height="323" alt="Screenshot 2026-12-26 182303" src="https://github.com/user-attachments/assets/325d481b-5b6c-493a-850a-2624d354ac7e" />
 
 [Download the Power BI file](medical-appointment-no-shows.pbix)
 
