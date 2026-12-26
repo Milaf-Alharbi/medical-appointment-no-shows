@@ -8,6 +8,7 @@
 This is a learning project built with Power BI to explore why patients miss their medical appointments. The goal was to understand who misses appointments the most, which health conditions are involved, and whether SMS reminders appear to help.
 
 **Data source:** [Medical Appointment No Shows (Kaggle)](https://www.kaggle.com/datasets/joniarroba/noshowappointments)
+
 **Tool:** Power BI
 
 ## 2\Data Preparation
@@ -24,10 +25,15 @@ This is a learning project built with Power BI to explore why patients miss thei
 
 ## 4\What I Learned
 1- Showing counts and showing rates answer different questions. A large count does not mean a high rate.
+
 2- Using `Sum` on a column like Handicap can mislead if its values are not 0/1, because one appointment can be counted more than once.
+
 3- A chart title must match exactly what the chart displays. For example, a chart showing each group's share of absences is not the same as the absence rate within each group.
+
 4- Cross-filtering between visuals can change what a chart means, so it is worth checking how visuals interact.
+
 5- Data cleaning matters before building visuals: removing empty and negative values and excluding minors changed the numbers I reported.
+
 6- Creating calculated columns with DAX (`SWITCH`, `IF`) to build age groups and a binary Handicap indicator.
 
 ## 5\Limitations
